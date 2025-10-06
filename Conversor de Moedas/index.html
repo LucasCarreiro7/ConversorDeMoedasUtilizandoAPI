@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Conversor de Moedas</h1>
+
+    <div class="container">
+        <input type="number" id="valor" placeholder="Digite um valor:" min="0" step="0.01">
+
+        <select id="moedaOriginal"></select>
+        <select id="moedaConvertida"></select>
+
+        <button onclick="converterValor()">Converter</button>
+    </div>
+
+    <div id="resultado"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
